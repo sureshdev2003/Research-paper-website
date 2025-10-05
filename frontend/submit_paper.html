@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Paper - Research Paper Submission & Review System</title>
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <header>
+        <h1>Research Paper Submission & Review System</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="author_dashboard.php">Dashboard</a></li>
+            <li><a href="submit_paper.html">Submit Paper</a></li>
+            <li><a href="my_papers.php">My Papers</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="../backend/logout.php">Logout</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>Submit Research Paper</h2>
+        <form action="../backend/submit_paper.php" method="post" enctype="multipart/form-data">
+            <label for="title">Paper Title:</label>
+            <input type="text" id="title" name="title" required title="Clear, descriptive title up to 255 characters">
+
+            <label for="abstract">Abstract:</label>
+            <textarea id="abstract" name="abstract" rows="5" required title="Brief summary of your paper (recommended 150-300 words)"></textarea>
+
+            <label for="keywords">Keywords (comma-separated):</label>
+            <input type="text" id="keywords" name="keywords" placeholder="e.g., machine learning, AI, research" title="Provide 3-6 keywords to help discovery">
+
+            <label for="paper_file">Upload Paper File (PDF/DOC/DOCX, max 50MB):</label>
+            <input type="file" id="paper_file" name="paper_file" accept=".pdf,.doc,.docx" required title="Accepted formats: PDF, DOC, DOCX. Max size: 50MB">
+
+            <input type="submit" value="Submit Paper">
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2023 Research Paper Submission & Review System</p>
+    </footer>
+</body>
+</html>

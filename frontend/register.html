@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Research Paper Submission & Review System</title>
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <header>
+        <h1>Research Paper Submission & Review System</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="browse_papers.php">Browse Papers</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.php">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>User Registration</h2>
+        <form action="../backend/register.php" method="post">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required title="3-50 characters; letters, numbers, underscores">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required title="Minimum 6 characters; use a strong password">
+
+            <label for="confirm_password">Confirm Password:</label>
+            <input type="password" id="confirm_password" name="confirm_password" required>
+
+            <label for="role">Role:</label>
+            <select id="role" name="role" required title="Select your role: Authors submit papers; Reviewers evaluate submissions.">
+                <option value="">Select Role</option>
+                <option value="author">Author</option>
+                <option value="reviewer">Reviewer</option>
+            </select>
+            <small class="text-muted">Admin registration is disabled. The Admin is created by the system owner.</small>
+
+            <label for="first_name">First Name:</label>
+            <input type="text" id="first_name" name="first_name" title="Your given name">
+
+            <label for="last_name">Last Name:</label>
+            <input type="text" id="last_name" name="last_name" title="Your family name">
+
+            <label for="institution">Institution:</label>
+            <input type="text" id="institution" name="institution" title="Your affiliated university or organization">
+
+            <input type="submit" value="Register">
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2023 Research Paper Submission & Review System</p>
+    </footer>
+</body>
+</html>
